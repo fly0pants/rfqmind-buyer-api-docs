@@ -10,6 +10,7 @@ RFQMind Industrial Sourcing & Buyer API Documentation
    trust-center
    buyer-api
    categories
+   product-catalog
 
 Core Platform Entry Points
 --------------------------
