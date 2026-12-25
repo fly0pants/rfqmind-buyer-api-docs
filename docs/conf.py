@@ -1,0 +1,5 @@
+project = 'RFQMind Buyer API & Industrial Sourcing Docs'
+author = 'MIAOZHIAI PTE. LTD.'
+copyright = '2026, RFQMind (MIAOZHIAI PTE. LTD.)'
+html_theme = 'furo'
+html_title = 'RFQMind — Industrial Sourcing, Trust Center & Buyer API Docs'
